@@ -1,5 +1,10 @@
 import { Project, SkillCategory, ExperienceItem, TimelineEvent, Service, Testimonial } from '../types';
 import brianImg from './brian.jpg';
+import farmerImage from './farmer.png';
+import hostelImage from './hostel.png';
+import AIImage from './AI RECALL ME.png';
+import AOPImange from './AOP.jpeg'
+import BossImage from './bossBenard.jpeg'
 export const PERSONAL_INFO = {
   name: "Brian Mugatsia",
   title: "Software Developer | AI Enthusiast | Data Science Student",
@@ -44,7 +49,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     category: "Backend & Databases",
     skills: [
       { name: "FastAPI", level: 90 },
-      { name: "Node.js", level: 85 },
+      { name: "Django", level: 85 },
       { name: "Spring Boot", level: 78 },
       { name: "PostgreSQL & MySQL", level: 88 },
       { name: "Firebase", level: 82 }
@@ -53,8 +58,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     category: "AI, Data Science & Tools",
     skills: [
-      { name: "Machine Learning / OpenAI APIs", level: 88 },
-      { name: "Pandas & NumPy", level: 84 },
+      { name: "Machine Learning / OpenAI APIs / GeminiAI APIs/ Cloude API (antropic)", level: 88 },
+      { name: "Pandas, NumPy, Matiplotlib, seaborn ", level: 84 },
       { name: "Docker & Linux", level: 82 },
       { name: "Git & Android Studio / Expo", level: 90 }
     ]
@@ -68,7 +73,7 @@ export const PROJECTS: Project[] = [
     category: "AI",
     description: "AI-powered academic assistant that transcribes audio, summarizes complex lectures, and generates contextual study cards for students.",
     technologies: ["React", "FastAPI", "Whisper AI", "OpenAI API", "PostgreSQL"],
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800",
+    image: AIImage,
     githubUrl: "https://github.com/BrianMugatsia",
     liveUrl: "https://lecturermind.example.com"
   },
@@ -79,7 +84,7 @@ export const PROJECTS: Project[] = [
     description: "Enterprise Android solution with a background listener service that securely proxies banking SMS transactions to full-stack microservices.",
     features: ["Background SMS listener", "Native Android / Foreground Service", "Real-time WebSockets", "FastAPI Sync"],
     technologies: ["React Native", "Native Android", "FastAPI", "Expo", "WebSockets"],
-    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800",
+    image: AOPImange,
     githubUrl: "https://github.com/BrianMugatsia"
   },
   {
@@ -89,7 +94,7 @@ export const PROJECTS: Project[] = [
     description: "Direct-to-consumer agricultural marketplace connecting local farmers with bulk buyers, complete with live search and payment integrations.",
     features: ["Product catalog & search", "Role-based authentication", "Supplier dashboard", "Responsive UI"],
     technologies: ["React", "Spring Boot", "MySQL", "Tailwind CSS"],
-    image: "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&q=80&w=800",
+    image: farmerImage,
     githubUrl: "https://github.com/BrianMugatsia"
   },
   {
@@ -99,7 +104,7 @@ export const PROJECTS: Project[] = [
     description: "Comprehensive reservation portal enabling students to select, verify, and reserve room accommodation with admin management tools.",
     features: ["Student auth", "Room availability tracking", "Admin analytics dashboard", "M-Pesa payment integration"],
     technologies: ["React", "Spring Boot", "MySQL", "REST APIs"],
-    image: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800",
+    image: hostelImage,
     githubUrl: "https://github.com/BrianMugatsia"
   }
 ];
@@ -121,7 +126,6 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: "Current",
     description: [
       "Crafted responsive and interactive user interfaces using modern React ecosystem.",
-      "Designed and integrated scalable REST APIs and WebSocket communication protocols.",
       "Contributed to core software architecture and code review standards."
     ]
   }
@@ -129,10 +133,10 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const TIMELINE_EVENTS: TimelineEvent[] = [
   { year: "2023", title: "First Line of Code", description: "Began journey into computer science and algorithms." },
-  { year: "2023", title: "Joined Maseno University", description: "Started B.Sc. in Mathematics and Computer Science." },
-  { year: "2023", title: "Built Farmers Hub & Hostel System", description: "Delivered first full-stack enterprise web platforms." },
-  { year: "2024", title: "Developed LecturerMind AI", description: "Combined AI speech recognition with LLM summarization." },
-  { year: "2024", title: "Joined Roberms Ltd & OctalFoundry", description: "Scaled production SMS forwarder & SACCO solutions." },
+  { year: "2024", title: "Joined Maseno University", description: "Started B.Sc. in Mathematics and Computer Science." },
+  { year: "2025", title: "Built Farmers Hub & Hostel System", description: "Delivered first full-stack enterprise web platforms." },
+  { year: "2026", title: "Developed LecturerMind AI", description: "Combined AI speech recognition with LLM summarization." },
+  { year: "2026", title: "Joined Roberms Ltd & OctalFoundry", description: "Scaled production SMS forwarder & SACCO solutions." },
   { year: "Present", title: "Data Science & AI Deep Dive", description: "Applying mathematical rigor to ML and deep learning models." }
 ];
 
@@ -148,8 +152,8 @@ export const ACHIEVEMENTS = [
 export const SERVICES: Service[] = [
   { title: "Web Development", description: "Fast, responsive web applications built with React, Vite, and modern CSS architecture.", icon: "Code2" },
   { title: "Mobile App Development", description: "Cross-platform iOS and Android apps powered by React Native and Expo.", icon: "Smartphone" },
-  { title: "Backend Systems", description: "Scalable REST APIs, WebSockets, and server architectures with FastAPI & Node.js.", icon: "Server" },
-  { title: "AI & ML Applications", description: "Integration of OpenAI, Whisper AI, and custom machine learning inference endpoints.", icon: "Brain" },
+  { title: "Backend Systems", description: "Scalable REST APIs, WebSockets, and server architectures with FastAPI, Spring boot, Django.", icon: "Server" },
+  { title: "AI & ML Applications", description: "Integration of OpenAI, Whisper AI, Datagram AI, Cloude antropic LLM and custom machine learning inference endpoints.", icon: "Brain" },
   { title: "Database Architecture", description: "Database schema modeling, indexing, and optimization for SQL & NoSQL systems.", icon: "Database" },
   { title: "Cloud & Automation", description: "Docker containerization, CI/CD pipelines, and Linux server management.", icon: "Cloud" }
 ];
@@ -160,7 +164,7 @@ export const TESTIMONIALS: Testimonial[] = [
     role: "Senior Director",
     company: "Roberms Limited",
     content: "Brian consistently delivers high-caliber mobile and backend features. His ability to build robust background SMS sync services under tight deadlines was outstanding.",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200"
+    avatar: BossImage,
   },
   
 ];

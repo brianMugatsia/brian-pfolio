@@ -70,7 +70,7 @@ export const Contact: React.FC = () => {
                   <input
                     type="text"
                     required
-                    placeholder="John Doe"
+                    placeholder="Brian Mugatsia"
                     className="w-full px-4 py-3 rounded-xl bg-brand-darker border border-brand-border text-white focus:outline-none focus:border-brand-cyan transition-colors text-sm"
                   />
                 </div>
@@ -79,7 +79,7 @@ export const Contact: React.FC = () => {
                   <input
                     type="email"
                     required
-                    placeholder="john@example.com"
+                    placeholder="brian@example.com"
                     className="w-full px-4 py-3 rounded-xl bg-brand-darker border border-brand-border text-white focus:outline-none focus:border-brand-cyan transition-colors text-sm"
                   />
                 </div>

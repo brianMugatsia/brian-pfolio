@@ -52,7 +52,7 @@ export const Hero: React.FC = () => {
         >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-card border border-brand-cyan/30 text-brand-cyan text-xs font-mono">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Silicon Valley AI Standard</span>
+            <span>Dream place to visit silicon valley</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white">
