@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion } from 'framer-motion';
+
 import { PERSONAL_INFO } from '../constants/portfolioData';
 import { Mail, MapPin, Send, CheckCircle } from 'lucide-react';
 

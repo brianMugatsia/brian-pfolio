@@ -1,6 +1,6 @@
 import React from 'react';
 import { PERSONAL_INFO } from '../constants/portfolioData';
-import { Github, Linkedin, Mail, Heart } from 'lucide-react';
+import { Github, ExternalLink } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
@@ -20,10 +20,10 @@ export const Footer: React.FC = () => {
             <Github className="w-5 h-5" />
           </a>
           <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white transition-colors">
-            <Linkedin className="w-5 h-5" />
+            <ExternalLink className="w-5 h-5" />
           </a>
           <a href={`mailto:${PERSONAL_INFO.email}`} className="text-slate-400 hover:text-white transition-colors">
-            <Mail className="w-5 h-5" />
+            <ExternalLink className="w-5 h-5" />
           </a>
         </div>
       </div>

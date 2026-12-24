@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { EXPERIENCES } from '../constants/portfolioData';
-import { Briefcase } from 'lucide-react';
+
 
 export const Experience: React.FC = () => {
   return (

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { PROJECTS } from '../constants/portfolioData';
-import { Github, ExternalLink, Code } from 'lucide-react';
+import { Github, ExternalLink } from 'lucide-react';
 
 export const Projects: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<'All' | 'AI' | 'Mobile' | 'Full Stack'>('All');

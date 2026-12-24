@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { STATS, PERSONAL_INFO } from '../constants/portfolioData';
-import { GraduationCap, Briefcase, Target, Award } from 'lucide-react';
+import { STATS } from '../constants/portfolioData';
+import { GraduationCap, Briefcase, Target } from 'lucide-react';
 
 export const About: React.FC = () => {
   return (
